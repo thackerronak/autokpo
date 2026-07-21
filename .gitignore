@@ -29,8 +29,11 @@ stats.html
 stats-client.html
 stats-worker.html
 
-# Claude Code
+# MCP (local configs — copy from .mcp.example.json)
 .mcp.json
+.cursor/mcp.json
+
+# Claude Code
 .claude/settings.local.json
 
 # OpenCode
@@ -38,6 +41,7 @@ opencode.jsonc
 
 # Turborepo
 .turbo/
+.dev-server.pid
 
 # Cloudflare Workers
 .wrangler

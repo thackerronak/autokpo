@@ -177,10 +177,8 @@
   --field-shadow: 0 0 0 0 transparent inset;
 }
 
-html,
-body,
-#root {
-  background: var(--background);
+iframe[src*='challenges.cloudflare.com'] {
+  z-index: 2147483647 !important;
 }
 
 @utility grid-background {

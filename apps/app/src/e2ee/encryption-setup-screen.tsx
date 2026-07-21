@@ -143,17 +143,16 @@ export function EncryptionSetupScreen({
             render={({ field, fieldState }) => (
               <div>
                 <Checkbox
-                  id="encryption-recovery-ack"
                   isInvalid={!!fieldState.error}
                   isSelected={field.value}
                   onBlur={field.onBlur}
                   onChange={field.onChange}
                 >
-                  <Checkbox.Control>
-                    <Checkbox.Indicator />
-                  </Checkbox.Control>
                   <Checkbox.Content>
-                    <Label htmlFor="encryption-recovery-ack">
+                    <Checkbox.Control>
+                      <Checkbox.Indicator />
+                    </Checkbox.Control>
+                    <Label>
                       <Trans>
                         Razumem da AutoKPO ne može da vrati ovu šifru ili
                         šifrovane podatke bez nje.
